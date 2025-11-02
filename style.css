@@ -1,0 +1,512 @@
+:root {
+  --primary: #fa7436;
+  --white: #ffffff;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Volkhov", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style-type: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.logo,
+.ipad-mob-logo {
+  font-size: 40px;
+  font-weight: 1000;
+}
+
+.navigation {
+  width: 100vw;
+  height: 100px;
+  background-color: white;
+  padding: 0 250px;
+  box-sizing: border-box;
+}
+
+.navigation .links-container ul {
+  column-gap: 80px;
+  list-style-type: none;
+  padding-right: 150px;
+}
+
+.navigation .links-container ul .link {
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 5px;
+}
+
+.navigation .links-container ul .link:hover {
+  color: var(--primary);
+}
+
+.navigation .links-container ul .active {
+  color: var(--primary);
+}
+
+.menu {
+  font-size: small;
+}
+
+.main-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 80px;
+}
+
+.content {
+  width: 40%;
+  padding-left: 100px;
+}
+
+.content h1 {
+  font-size: 60px;
+}
+
+.content h1 span {
+  color: var(--primary);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.content p {
+  margin-top: 25px;
+  font-size: 18px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.btn {
+  background-color: #fff;
+  border: 1px solid var(--primary);
+  border-radius: 0.3rem;
+  color: var(--primary);
+  cursor: pointer;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 13px 28px;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  color: var(--primary);
+}
+
+.image-section {
+  width: 550px;
+}
+
+.image-section img {
+  width: 100%;
+  max-width: 450px;
+  display: block;
+}
+
+.things-section {
+  text-align: left;
+  padding: 80px 10%;
+}
+
+.things-section h2 {
+  font-size: 50px;
+  color: #1a1a1a;
+}
+
+.things-section h2 span {
+  color: var(--primary);
+}
+
+.things-section p {
+  color: #555;
+  max-width: 600px;
+  margin: 10px auto 50px;
+  font-size: 15px;
+  line-height: 1.5;
+  justify-content: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 25px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.deals,
+.vacation {
+  text-align: center;
+  padding: 40px 40px;
+}
+
+.deals h2,
+.vacation h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.deals h2 span,
+.vacation h2 span {
+  color: var(--primary);
+}
+
+.deals p,
+.vacation p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin: 10px auto 50px;
+  line-height: 1.5;
+}
+.price { 
+  margin-top: 8px;
+ } 
+.old { 
+  text-decoration: line-through; color: #999; margin-right: 8px;
+ } 
+.new { 
+  color: #ff6b35; font-weight: 600; background-color: #ffceb8;
+ } 
+.rating { 
+  position: absolute; top: 15px; right: 20px; color: #ffb400; font-weight: 500; }
+
+.deal-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.deal-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.deal-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.img-container {
+  position: relative;
+}
+
+.img-container img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  transition: 0.3s ease;
+}
+
+.deal-card:hover img {
+  filter: brightness(0.6);
+}
+
+.book-btn {
+  position: absolute;
+  bottom: 45%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  display: none;
+}
+
+.deal-card:hover .book-btn {
+  display: block;
+}
+
+.deal-info {
+  padding: 15px 20px 25px;
+  text-align: left;
+  position: relative;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-row h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.price {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.price i {
+  font-size: 0.9rem;
+  color: gold;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.trip {
+  color: var(--primary);
+}
+.latest-posts {
+  text-align: center;
+  padding: 40px 40px;
+}
+
+.latest-posts h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.latest-posts h2 span {
+  color: var(--primary);
+}
+
+.post-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 250px));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.post-card img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+
+
+.post-info {
+  padding: 1rem 1.2rem;
+  text-align: left;
+}
+
+.post-info h3 {
+  font-size: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.post-info .date {
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+.subscribe-section {
+  background: var(--primary);
+  color: var(--white);
+  text-align: center;
+  padding: 4rem 2rem;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 1200px;
+  margin: 4rem auto;
+}
+
+.subscribe-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.subscribe-form input {
+  flex: 1;
+  border: none;
+  padding: 20px 30px;
+  font-size: 1rem;
+  outline: none;
+  border-radius: 12px 12px;
+}
+
+.subscribe-form button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 10px 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px;
+}
+.footer {
+  background: var(--light-bg);
+  padding: 4rem 2rem 2rem;
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  border-bottom: 1px solid #e3e3e3;
+  padding-bottom: 2rem;
+}
+
+.footer-col h2,
+.footer-col h3 {
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.footer-brand p {
+  color: var(--text-grey);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social-icons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--text-dark);
+  font-size: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.social-icons a.active {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.social-icons a:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.7rem;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: var(--text-grey);
+  transition: 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: var(--primary);
+}

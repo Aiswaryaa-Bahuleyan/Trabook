@@ -1,0 +1,50 @@
+@media screen and (min-width: 1200px) {
+  .menu{
+    display: none;
+    visibility: hidden;
+  }
+  .ipad-mob-logo{
+    display: none;
+    visibility: hidden;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+.links-container {
+    display: none;
+    visibility: hidden;
+  }
+  .logo{
+    display: none;
+    visibility: hidden;
+  }
+  .ipad-mob-logo{
+    align-items: center;
+  }
+  
+}
+
+@media screen and (max-width: 768px) {
+  .links-container {
+    display: none;
+    visibility: hidden;
+  }
+  .image-section{
+    display: none;
+    visibility: hidden;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .navigation{
+    
+  }
+  .links-container {
+    display: none;
+    visibility: hidden;
+  }
+  .image-section{
+    display: none;
+    visibility: hidden;
+  }
+}
